@@ -1,0 +1,23 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\section*{Bell--CHSH virtual laboratory}
+\begin{align*}
+|\Phi_\chi\rangle&=\cos\chi|HH\rangle+\sin\chi|VV\rangle,\\
+\rho&=V|\Phi_\chi\rangle\langle\Phi_\chi|+(1-V)I_4/4,\\
+M(\theta)&=\cos(2\theta)\sigma_z+\sin(2\theta)\sigma_x,\\
+m_A&=V\cos(2\chi)\cos(2a_x),\quad m_B=V\cos(2\chi)\cos(2b_y),\\
+E_{xy}&=V[\cos(2a_x)\cos(2b_y)+\sin(2\chi)\sin(2a_x)\sin(2b_y)],\\
+P(A,B|x,y)&=(1+A m_A+B m_B+AB E_{xy})/4,\\
+\hat E_{xy}&=\frac{N_{++}+N_{--}-N_{+-}-N_{-+}}{N_{++}+N_{--}+N_{+-}+N_{-+}},\\
+S&=E_{00}+E_{01}+E_{10}-E_{11},\quad |S|_{\mathrm{LHV}}\le 2,\\
+S_{\max}&=2V\sqrt{1+\sin^2(2\chi)},\quad C=\max(0,V\sin(2\chi)-(1-V)/2),\\
+\operatorname{SE}(\hat E)&=\sqrt{(1-\hat E^2)/(N-1)},\quad
+\operatorname{SE}(\hat S)=\sqrt{\sum_{xy}\operatorname{SE}(\hat E_{xy})^2},\\
+w&=P(AB=(-1)^{xy})=\frac12+\frac S8,\quad w_{\mathrm{LHV}}\le 3/4,\\
+p_{\mathrm{bound}}&=\exp[-2N\max(0,\hat w-3/4)^2].
+\end{align*}
+For the all-trial analysis, assign every no-click outcome to +1 before
+computing the product. The game bound applies to uniformly random independent settings and
+a single preplanned all-trial experiment. The simulation is not a real Bell test.
+\end{document}
