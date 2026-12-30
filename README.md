@@ -84,4 +84,4 @@ An ideal two-qubit probability simulator, not a real experiment. No spacelike-se
 
 ## Acknowledgement
 
-Developed for Nabin Pandey's undergraduate virtual physics labs, with assistance from OpenAI ChatGPT and Nabin's Physics Tutor and Scientific Analysis workflows. The referenced sources inform the physics; the implementation, diagrams, and generated data are original and synthetic. No institutional affiliation or endorsement is implied.
+Part of my undergraduate virtual physics laboratory collection. I used ChatGPT to help develop the simulation, tests and documentation. The referenced sources inform the physics; the implementation, diagrams, and generated data are original and synthetic. No institutional affiliation or endorsement is implied.
